@@ -1,0 +1,16 @@
+{
+  "name": "Hakimi Dawakhana",
+  "short_name": "Hakimi Dawakhana",
+  "description": "Confidential Ayurvedic & Unani sexual wellness consultations for men and women in Udaipur and online.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#0B3B2E",
+  "icons": [
+    {
+      "src": "assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,257 +1,270 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FAQ | Hakimi Dawakhana</title>
-    <meta name="description" content="Find answers to frequently asked questions about Hakimi Dawakhana. Contact us for more information.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B3B2E">
+  <meta name="msapplication-TileColor" content="#0B3B2E">
 
-    <link rel="stylesheet" href="style.css">
+  <title>FAQ | Hakimi Dawakhana — Private Ayurvedic &amp; Sexology Consultations</title>
+  <meta name="description" content="Answers to frequently asked questions about Hakimi Dawakhana, privacy, male &amp; female Ayurvedic sexologist consultations, online appointments, and clinic timings.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://eshbanoliver.github.io/hakmi/faq.html">
 
-    <style>
-        /* FAQ PAGE */
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FAQ | Hakimi Dawakhana">
+  <meta property="og:description" content="Find answers about confidentiality, online Ayurvedic consultations, and visiting Hakimi Dawakhana in Udaipur.">
+  <meta property="og:url" content="https://eshbanoliver.github.io/hakmi/faq.html">
+  <meta property="og:image" content="https://eshbanoliver.github.io/hakmi/assets/images/about.jpg">
 
-        .faq-section {
-            background: #ffffff;
-            padding: 70px 20px;
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Are consultations at Hakimi Dawakhana private and confidential?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every consultation, phone call, and patient enquiry is handled with strict confidentiality and discretion."
         }
-
-        .faq-container {
-            max-width: 850px;
-            margin: 35px auto 0;
+      },
+      {
+        "@type": "Question",
+        "name": "Do you offer Online Ayurvedic Sexologist Doctors consultations?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Patients outside Udaipur or those preferring remote care can schedule a private phone or video teleconsultation by calling 07411808236."
         }
-
-        .faq-item {
-            background: #EAF6FF;
-            border: 1px solid #C9E7F8;
-            border-radius: 10px;
-            margin-bottom: 15px;
-            overflow: hidden;
-            transition: 0.3s ease;
+      },
+      {
+        "@type": "Question",
+        "name": "Are consultations available for both men and women?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We provide dedicated Ayurvedic Sexologist Doctors For Male, Men Sexologists, and Ayurvedic Sexologist Doctors For Female wellness consultations."
         }
-
-        .faq-item:hover {
-            background: #DDF1FF;
+      },
+      {
+        "@type": "Question",
+        "name": "Where is Hakimi Dawakhana located and how can I check timings?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Hakimi Dawakhana is located near Arvana Mall in Udaipur, Rajasthan. Please call 07411808236 to confirm daily consultation slots and availability."
         }
-
-        .faq-item summary {
-            padding: 20px;
-            padding-right: 50px;
-            font-size: 16px;
-            font-weight: 600;
-            color: #075184;
-            cursor: pointer;
-            list-style: none;
-            position: relative;
-        }
-
-        .faq-item summary::-webkit-details-marker {
-            display: none;
-        }
-
-        .faq-item summary::after {
-            content: "+";
-            position: absolute;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            font-size: 24px;
-            color: #087DBB;
-        }
-
-        .faq-item[open] summary::after {
-            content: "−";
-        }
-
-        .faq-item p {
-            padding: 0 20px 20px;
-            margin: 0;
-            color: #444;
-            font-size: 15px;
-            line-height: 1.8;
-        }
-
-        .faq-item a {
-            color: #087DBB;
-            font-weight: 600;
-            text-decoration: none;
-        }
-
-        /* CONTACT BOX */
-
-        .faq-contact {
-            background: linear-gradient(135deg, #075184, #168dcc);
-            color: white;
-            text-align: center;
-            padding: 45px 20px;
-            margin-top: 50px;
-            border-radius: 12px;
-        }
-
-        .faq-contact h2 {
-            color: white;
-            margin-bottom: 12px;
-        }
-
-        .faq-contact p {
-            color: white;
-            margin-bottom: 22px;
-        }
-
-        .faq-contact a {
-            display: inline-block;
-            background: white;
-            color: #075184;
-            padding: 13px 25px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .faq-contact a:hover {
-            background: #EAF6FF;
-        }
-
-        /* MOBILE */
-
-        @media (max-width: 600px) {
-            .faq-section {
-                padding: 45px 15px;
-            }
-
-            .faq-item summary {
-                font-size: 14px;
-                padding: 16px 45px 16px 15px;
-            }
-
-            .faq-item p {
-                font-size: 14px;
-                padding: 0 15px 16px;
-            }
-
-            .faq-contact {
-                padding: 35px 15px;
-            }
-        }
-    </style>
+      }
+    ]
+  }
+  </script>
 </head>
-
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- HEADER -->
-    <header>
-        <div class="container navbar">
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-items">
+        <span class="top-bar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          100% Private &amp; Confidential Consultations
+        </span>
+        <span class="top-bar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Arvana Mall, Udaipur &bull; Online Across India
+        </span>
+      </div>
+      <a href="tel:+917411808236" class="top-bar-cta">Direct Helpline: 07411808236</a>
+    </div>
+  </div>
 
-            <a href="index.html" class="logo">
-                Hakimi <span>Dawakhana</span>
-            </a>
-
-            <button class="menu-toggle" id="menuToggle">☰</button>
-
-            <nav id="navMenu">
-                <a href="index.html">Home</a>
-                <a href="about.html">About</a>
-                <a href="services.html">Services</a>
-                <a href="faq.html">FAQ</a>
-                <a href="contact.html">Contact</a>
-            </nav>
-
-            <a href="tel:07411808236" class="nav-btn">Call Now</a>
-
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="Hakimi Dawakhana Home">
+        <img src="assets/images/favicon.svg" alt="Hakimi Dawakhana emblem" width="40" height="40">
+        <div class="brand-text">
+          <span class="brand-name">Hakimi <span>Dawakhana</span></span>
+          <span class="brand-tagline">Ayurvedic &amp; Sexual Wellness</span>
         </div>
-    </header>
+      </a>
 
-    <!-- FAQ HERO -->
+      <nav id="navMenu" class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="faq.html" class="active">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+917411808236" class="btn btn-primary nav-call-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call 07411808236
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
     <section class="page-hero">
-        <div class="container">
-            <span>FAQ</span>
-            <h1>Frequently Asked Questions</h1>
-            <p>How Can We Help You?</p>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>FAQ</span>
         </div>
+        <h1>Frequently Asked Questions</h1>
+        <p>Clear, honest answers about our consultations, privacy standards, online appointments, and clinic visits.</p>
+      </div>
     </section>
 
-    <!-- FAQ SECTION -->
-    <section class="section faq-section">
-
-        <div class="container">
-
-            <div class="section-heading">
-                <span class="tag">FAQ</span>
-                <h2>How Can We Help You?</h2>
-                <p>Find answers to some commonly asked questions.</p>
-            </div>
-
-            <div class="faq-container">
-
-                <details class="faq-item">
-                    <summary>1. What is Hakimi Dawakhana?</summary>
-                    <p>
-                        Hakimi Dawakhana is the name of our establishment.
-                        Contact us for more information about our services.
-                    </p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>2. How can I contact you?</summary>
-                    <p>
-                        You can contact us by calling
-                        <a href="tel:07411808236">07411808236</a>.
-                    </p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>3. How can I know about your services?</summary>
-                    <p>
-                        Visit our <a href="services.html">Services page</a>
-                        or call us for the latest information.
-                    </p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>4. How can I ask about consultation timings?</summary>
-                    <p>
-                        Please contact us directly to confirm consultation
-                        availability and timings.
-                    </p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>5. Can I get medical advice through this website?</summary>
-                    <p>
-                        This website provides general information only.
-                        For personal medical advice, consult a qualified
-                        healthcare professional.
-                    </p>
-                </details>
-
-            </div>
-
-            <!-- CONTACT BOX -->
-            <div class="faq-contact">
-                <h2>Have Any Questions?</h2>
-                <p>Contact Hakimi Dawakhana for more information.</p>
-                <a href="tel:07411808236">Call 07411808236</a>
-            </div>
-
+    <section class="section section-sage">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Patient Guide</span>
+          <h2>How Can We Help You?</h2>
+          <p>Review common questions below or call us directly for personal assistance.</p>
         </div>
 
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>1. Are consultations at Hakimi Dawakhana private and confidential?</summary>
+            <div class="faq-body">
+              <p>Yes. Privacy is a cornerstone of our practice. All phone enquiries, online appointments, and in-clinic visits are handled with strict confidentiality and without judgment.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>2. What services do your Ayurvedic Sexologist Doctors provide?</summary>
+            <div class="faq-body">
+              <p>We offer confidential clinical consultations for men, women, and couples—including Sexologist Doctors For Male, Ayurvedic Sexologist Doctors For Male, Ayurvedic Sexologist Doctors For Female, Men Sexologists, and Online Ayurvedic Sexologist Doctors. View the full list on our <a href="services.html">Services page</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>3. Can I book an Online Ayurvedic Sexologist consultation from outside Udaipur?</summary>
+            <div class="faq-body">
+              <p>Yes. If you cannot visit our Udaipur clinic in person, you can schedule a private phone or video teleconsultation. Call <a href="tel:+917411808236">07411808236</a> or submit a request via our <a href="contact.html">Contact page</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>4. Do you offer consultations specifically for women?</summary>
+            <div class="faq-body">
+              <p>Yes. Our Ayurvedic Sexologist Doctors For Female focus on comfortable, respectful guidance for women's intimacy wellness, vitality, and hormonal balance.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>5. Where is Hakimi Dawakhana located and how do I confirm timings?</summary>
+            <div class="faq-body">
+              <p>Our clinic is located near Arvana Mall in Udaipur, Rajasthan (see map on our <a href="contact.html#location-map">Contact page</a>). Please call <a href="tel:+917411808236">07411808236</a> before visiting to confirm daily appointment slots.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>6. How do I book an appointment with minimal waiting time?</summary>
+            <div class="faq-body">
+              <p>Simply call <a href="tel:+917411808236">07411808236</a> ahead of time to reserve a dedicated slot. Pre-booked slots help ensure private entry and unhurried one-on-one time with the doctor.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>7. Can I receive a diagnosis or prescription just by reading the website?</summary>
+            <div class="faq-body">
+              <p>No. This website provides general educational and service information only. Every individual's health profile is different, so personalized guidance requires a direct consultation with a qualified healthcare practitioner.</p>
+            </div>
+          </details>
+        </div>
+      </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer>
-        <div class="container">
-            <h3>Hakimi Dawakhana</h3>
-            <p>For more information, contact us.</p>
-            <p>
-                Phone:
-                <a href="tel:07411808236">07411808236</a>
-            </p>
-            <p>© 2026 Hakimi Dawakhana. All Rights Reserved.</p>
+    <section class="section section-white">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Still Have a Question?</h2>
+            <p>Our team is happy to answer your questions privately over a quick phone call.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="tel:+917411808236" class="btn btn-gold">Call 07411808236</a>
+            <a href="contact.html" class="btn btn-outline-light">Send Enquiry</a>
+          </div>
         </div>
-    </footer>
+      </div>
+    </section>
+  </main>
 
-    <script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>Hakimi <span>Dawakhana</span></h2>
+          <p>Providing confidential, respectful Ayurvedic &amp; Unani sexual wellness consultations for men, women, and couples in Udaipur and online across India.</p>
+          <span class="footer-badge">100% Privacy &amp; Discretion</span>
+        </div>
 
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="faq.html">Frequently Asked Questions</a></li>
+            <li><a href="contact.html">Contact &amp; Appointment</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Specialties</h3>
+          <ul>
+            <li><a href="services.html">Sexologist Doctors</a></li>
+            <li><a href="services.html">Sexologist Doctors For Male</a></li>
+            <li><a href="services.html">Ayurvedic Sexologist For Male</a></li>
+            <li><a href="services.html">Ayurvedic Sexologist For Female</a></li>
+            <li><a href="services.html">Online Ayurvedic Sexologist Doctors</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact &amp; Clinic</h3>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+917411808236">07411808236</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Near Arvana Mall, Udaipur, Rajasthan</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>In-Clinic &amp; Online Consultations</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Hakimi Dawakhana. All Rights Reserved.</span>
+        <p class="footer-disclaimer">Health Disclaimer: Information on this website is for educational purposes and general consultation enquiries only. Personalized recommendations require a direct consultation with a qualified practitioner.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="tel:+917411808236" class="floating-call" aria-label="Call Hakimi Dawakhana">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call 07411808236
+  </a>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
