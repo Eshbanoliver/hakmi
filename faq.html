@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | Hakimi Dawakhana</title>
+    <meta name="description" content="Find answers to frequently asked questions about Hakimi Dawakhana. Contact us for more information.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* FAQ PAGE */
+
+        .faq-section {
+            background: #ffffff;
+            padding: 70px 20px;
+        }
+
+        .faq-container {
+            max-width: 850px;
+            margin: 35px auto 0;
+        }
+
+        .faq-item {
+            background: #EAF6FF;
+            border: 1px solid #C9E7F8;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            transition: 0.3s ease;
+        }
+
+        .faq-item:hover {
+            background: #DDF1FF;
+        }
+
+        .faq-item summary {
+            padding: 20px;
+            padding-right: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            color: #075184;
+            cursor: pointer;
+            list-style: none;
+            position: relative;
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-item summary::after {
+            content: "+";
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 24px;
+            color: #087DBB;
+        }
+
+        .faq-item[open] summary::after {
+            content: "−";
+        }
+
+        .faq-item p {
+            padding: 0 20px 20px;
+            margin: 0;
+            color: #444;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .faq-item a {
+            color: #087DBB;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        /* CONTACT BOX */
+
+        .faq-contact {
+            background: linear-gradient(135deg, #075184, #168dcc);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+            margin-top: 50px;
+            border-radius: 12px;
+        }
+
+        .faq-contact h2 {
+            color: white;
+            margin-bottom: 12px;
+        }
+
+        .faq-contact p {
+            color: white;
+            margin-bottom: 22px;
+        }
+
+        .faq-contact a {
+            display: inline-block;
+            background: white;
+            color: #075184;
+            padding: 13px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .faq-contact a:hover {
+            background: #EAF6FF;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 600px) {
+            .faq-section {
+                padding: 45px 15px;
+            }
+
+            .faq-item summary {
+                font-size: 14px;
+                padding: 16px 45px 16px 15px;
+            }
+
+            .faq-item p {
+                font-size: 14px;
+                padding: 0 15px 16px;
+            }
+
+            .faq-contact {
+                padding: 35px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                Hakimi <span>Dawakhana</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <nav id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="tel:07411808236" class="nav-btn">Call Now</a>
+
+        </div>
+    </header>
+
+    <!-- FAQ HERO -->
+    <section class="page-hero">
+        <div class="container">
+            <span>FAQ</span>
+            <h1>Frequently Asked Questions</h1>
+            <p>How Can We Help You?</p>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="section faq-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="tag">FAQ</span>
+                <h2>How Can We Help You?</h2>
+                <p>Find answers to some commonly asked questions.</p>
+            </div>
+
+            <div class="faq-container">
+
+                <details class="faq-item">
+                    <summary>1. What is Hakimi Dawakhana?</summary>
+                    <p>
+                        Hakimi Dawakhana is the name of our establishment.
+                        Contact us for more information about our services.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>2. How can I contact you?</summary>
+                    <p>
+                        You can contact us by calling
+                        <a href="tel:07411808236">07411808236</a>.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>3. How can I know about your services?</summary>
+                    <p>
+                        Visit our <a href="services.html">Services page</a>
+                        or call us for the latest information.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>4. How can I ask about consultation timings?</summary>
+                    <p>
+                        Please contact us directly to confirm consultation
+                        availability and timings.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>5. Can I get medical advice through this website?</summary>
+                    <p>
+                        This website provides general information only.
+                        For personal medical advice, consult a qualified
+                        healthcare professional.
+                    </p>
+                </details>
+
+            </div>
+
+            <!-- CONTACT BOX -->
+            <div class="faq-contact">
+                <h2>Have Any Questions?</h2>
+                <p>Contact Hakimi Dawakhana for more information.</p>
+                <a href="tel:07411808236">Call 07411808236</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <h3>Hakimi Dawakhana</h3>
+            <p>For more information, contact us.</p>
+            <p>
+                Phone:
+                <a href="tel:07411808236">07411808236</a>
+            </p>
+            <p>© 2026 Hakimi Dawakhana. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
