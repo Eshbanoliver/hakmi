@@ -13,13 +13,22 @@ document.addEventListener("DOMContentLoaded", () => {
   initScrollReveal();
 });
 
-/* STICKY HEADER SHADOW */
+/* STICKY HEADER SHADOW & SCROLL PROGRESS */
 function initStickyHeader() {
   const header = document.querySelector(".site-header");
-  if (!header) return;
+  const progressBar = document.createElement("div");
+  progressBar.className = "scroll-progress-bar";
+  progressBar.setAttribute("aria-hidden", "true");
+  document.body.prepend(progressBar);
 
   const onScroll = () => {
-    header.classList.toggle("scrolled", window.scrollY > 12);
+    if (header) {
+      header.classList.toggle("scrolled", window.scrollY > 12);
+    }
+    const maxScroll =
+      document.documentElement.scrollHeight - window.innerHeight;
+    const pct = maxScroll > 0 ? Math.min(100, (window.scrollY / maxScroll) * 100) : 0;
+    progressBar.style.width = `${pct.toFixed(1)}%`;
   };
 
   window.addEventListener("scroll", onScroll, { passive: true });
