@@ -9,6 +9,8 @@ document.addEventListener("DOMContentLoaded", () => {
   initTestimonialCarousel();
   initServiceFilters();
   initContactForm();
+  initScrollTopButton();
+  initScrollReveal();
 });
 
 /* STICKY HEADER SHADOW */
@@ -49,13 +51,14 @@ function initMobileNav() {
   });
 }
 
-/* HERO 4-SLIDE SHOWCASE */
+/* HERO 5-IMAGE SLIDER WITH SWIPE & COUNTER */
 function initHeroSlider() {
   const slides = Array.from(document.querySelectorAll(".hero-slide"));
   const dotsContainer = document.getElementById("sliderDots");
   const prevBtn = document.getElementById("prevSlide");
   const nextBtn = document.getElementById("nextSlide");
   const showcase = document.querySelector(".hero-showcase");
+  const frame = document.querySelector(".hero-frame");
 
   if (slides.length === 0) return;
 
@@ -68,7 +71,7 @@ function initHeroSlider() {
       const dot = document.createElement("button");
       dot.type = "button";
       dot.className = "slider-dot" + (idx === 0 ? " active" : "");
-      dot.setAttribute("aria-label", `Show slide ${idx + 1}`);
+      dot.setAttribute("aria-label", `Show slide ${idx + 1} of ${slides.length}`);
       dot.addEventListener("click", () => {
         goToSlide(idx);
         restartTimer();
@@ -124,6 +127,30 @@ function initHeroSlider() {
   if (showcase) {
     showcase.addEventListener("mouseenter", stopTimer);
     showcase.addEventListener("mouseleave", startTimer);
+  }
+
+  if (frame) {
+    let touchStartX = 0;
+    frame.addEventListener(
+      "touchstart",
+      (e) => {
+        touchStartX = e.changedTouches[0].clientX;
+      },
+      { passive: true }
+    );
+
+    frame.addEventListener(
+      "touchend",
+      (e) => {
+        const touchEndX = e.changedTouches[0].clientX;
+        const deltaX = touchEndX - touchStartX;
+        if (Math.abs(deltaX) > 40) {
+          goToSlide(deltaX < 0 ? currentIndex + 1 : currentIndex - 1);
+          restartTimer();
+        }
+      },
+      { passive: true }
+    );
   }
 
   goToSlide(0);
@@ -257,7 +284,7 @@ function initContactForm() {
     }
 
     const summary = [
-      `Hello Hakimi Dawakhana, I would like to book a confidential consultation.`,
+      "Hello Hakimi Dawakhana, I would like to book a confidential consultation.",
       `Name: ${name}`,
       `Phone: ${phone}`,
       service ? `Service: ${service}` : null,
@@ -276,6 +303,48 @@ function initContactForm() {
 
     form.reset();
   });
+}
+
+/* RIGHT-SIDE SCROLL TO TOP BUTTON */
+function initScrollTopButton() {
+  const scrollBtn = document.getElementById("scrollTopBtn");
+  if (!scrollBtn) return;
+
+  const toggleVisibility = () => {
+    scrollBtn.classList.toggle("visible", window.scrollY > 320);
+  };
+
+  window.addEventListener("scroll", toggleVisibility, { passive: true });
+  toggleVisibility();
+
+  scrollBtn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
+
+/* SCROLL REVEAL ENTRANCE ANIMATIONS */
+function initScrollReveal() {
+  const revealEls = Array.from(document.querySelectorAll(".reveal"));
+  if (revealEls.length === 0) return;
+
+  if (!("IntersectionObserver" in window)) {
+    revealEls.forEach((el) => el.classList.add("is-visible"));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+  );
+
+  revealEls.forEach((el) => observer.observe(el));
 }
 
 function escapeHtml(text) {
