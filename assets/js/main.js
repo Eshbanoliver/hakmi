@@ -51,14 +51,14 @@ function initMobileNav() {
   });
 }
 
-/* HERO 5-IMAGE SLIDER WITH SWIPE & COUNTER */
+/* HERO 5-IMAGE FULL-WIDTH SLIDER WITH SWIPE & COUNTER */
 function initHeroSlider() {
+  const heroSlider = document.getElementById("heroSlider");
   const slides = Array.from(document.querySelectorAll(".hero-slide"));
   const dotsContainer = document.getElementById("sliderDots");
+  const counterEl = document.getElementById("heroSlideCounter");
   const prevBtn = document.getElementById("prevSlide");
   const nextBtn = document.getElementById("nextSlide");
-  const showcase = document.querySelector(".hero-showcase");
-  const frame = document.querySelector(".hero-frame");
 
   if (slides.length === 0) return;
 
@@ -89,6 +89,9 @@ function initHeroSlider() {
     dots.forEach((dot, i) => {
       dot.classList.toggle("active", i === currentIndex);
     });
+    if (counterEl) {
+      counterEl.textContent = `${currentIndex + 1} / ${slides.length}`;
+    }
   }
 
   function startTimer() {
@@ -124,14 +127,12 @@ function initHeroSlider() {
     });
   }
 
-  if (showcase) {
-    showcase.addEventListener("mouseenter", stopTimer);
-    showcase.addEventListener("mouseleave", startTimer);
-  }
+  if (heroSlider) {
+    heroSlider.addEventListener("mouseenter", stopTimer);
+    heroSlider.addEventListener("mouseleave", startTimer);
 
-  if (frame) {
     let touchStartX = 0;
-    frame.addEventListener(
+    heroSlider.addEventListener(
       "touchstart",
       (e) => {
         touchStartX = e.changedTouches[0].clientX;
@@ -139,7 +140,7 @@ function initHeroSlider() {
       { passive: true }
     );
 
-    frame.addEventListener(
+    heroSlider.addEventListener(
       "touchend",
       (e) => {
         const touchEndX = e.changedTouches[0].clientX;
