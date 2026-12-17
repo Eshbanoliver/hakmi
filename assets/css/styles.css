@@ -670,50 +670,94 @@ h1, h2, h3, .font-display {
 
 /* TRUST PILLARS BAR */
 .trust-strip {
-  background: var(--surface-white);
+  background: var(--surface-light);
   border-bottom: 1px solid var(--border-subtle);
-  padding: 30px 0;
+  padding: 36px 0;
 }
 
 .trust-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 22px;
+  gap: 20px;
 }
 
 .trust-card {
   display: flex;
   align-items: flex-start;
   gap: 14px;
-  padding: 14px 12px;
+  padding: 20px 18px;
   border-radius: var(--radius-md);
-  transition: background-color var(--transition), transform var(--transition);
+  background: var(--surface-white);
+  border: 1px solid var(--border-ice);
+  border-top: 4px solid var(--blue-500);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition), border-color var(--transition);
+}
+
+.trust-card:nth-child(1) {
+  background: linear-gradient(180deg, #eff7ff 0%, #ffffff 65%);
+  border-color: #bfe0ff;
+  border-top-color: #0879c5;
+}
+
+.trust-card:nth-child(2) {
+  background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 65%);
+  border-color: #a7f3d0;
+  border-top-color: #0d9488;
+}
+
+.trust-card:nth-child(3) {
+  background: linear-gradient(180deg, #fffbeb 0%, #ffffff 65%);
+  border-color: #fde68a;
+  border-top-color: #d97706;
+}
+
+.trust-card:nth-child(4) {
+  background: linear-gradient(180deg, #eef2ff 0%, #ffffff 65%);
+  border-color: #c7d2fe;
+  border-top-color: #4f46e5;
 }
 
 .trust-card:hover {
-  background: var(--blue-100);
-  transform: translateY(-2px);
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
 }
 
 .trust-icon {
-  width: 46px;
-  height: 46px;
+  width: 48px;
+  height: 48px;
   border-radius: 12px;
-  background: linear-gradient(135deg, var(--blue-100), #d5ecfc);
-  color: var(--blue-500);
-  border: 1px solid var(--border-ice);
+  background: linear-gradient(135deg, #0879c5, #075184);
+  color: var(--surface-white);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  transition: background var(--transition), color var(--transition), transform var(--transition);
+  box-shadow: 0 6px 14px rgba(8, 121, 197, 0.24);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.trust-card:nth-child(2) .trust-icon,
+.pillar-card:nth-child(2) .trust-icon {
+  background: linear-gradient(135deg, #10b981, #0f766e);
+  box-shadow: 0 6px 14px rgba(13, 148, 136, 0.26);
+}
+
+.trust-card:nth-child(3) .trust-icon,
+.pillar-card:nth-child(3) .trust-icon {
+  background: linear-gradient(135deg, #f59e0b, #b45309);
+  box-shadow: 0 6px 14px rgba(217, 119, 6, 0.26);
+}
+
+.trust-card:nth-child(4) .trust-icon,
+.pillar-card:nth-child(4) .trust-icon {
+  background: linear-gradient(135deg, #6366f1, #3730a3);
+  box-shadow: 0 6px 14px rgba(79, 70, 229, 0.26);
 }
 
 .trust-card:hover .trust-icon,
 .pillar-card:hover .trust-icon {
-  background: linear-gradient(135deg, var(--blue-500), var(--navy-800));
-  color: var(--surface-white);
-  transform: scale(1.05);
+  transform: scale(1.08) rotate(-4deg);
 }
 
 .trust-icon svg {
@@ -912,19 +956,39 @@ h1, h2, h3, .font-display {
   width: 52px;
   height: 52px;
   border-radius: 14px;
-  background: linear-gradient(135deg, var(--blue-100), #d5ecfc);
-  color: var(--blue-500);
-  border: 1px solid var(--border-ice);
+  background: linear-gradient(135deg, #0879c5, #075184);
+  color: var(--surface-white);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: background var(--transition), color var(--transition), transform var(--transition);
+  box-shadow: 0 8px 18px rgba(8, 121, 197, 0.24);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.service-card:nth-child(2) .service-icon-box,
+.service-card:nth-child(6) .service-icon-box {
+  background: linear-gradient(135deg, #0284c7, #1e3a8a);
+}
+
+.service-card:nth-child(3) .service-icon-box,
+.service-card:nth-child(4) .service-icon-box {
+  background: linear-gradient(135deg, #10b981, #0f766e);
+  box-shadow: 0 8px 18px rgba(13, 148, 136, 0.24);
+}
+
+.service-card:nth-child(5) .service-icon-box {
+  background: linear-gradient(135deg, #ec4899, #be185d);
+  box-shadow: 0 8px 18px rgba(219, 39, 119, 0.24);
+}
+
+.service-card:nth-child(7) .service-icon-box,
+.service-card:nth-child(8) .service-icon-box {
+  background: linear-gradient(135deg, #6366f1, #3730a3);
+  box-shadow: 0 8px 18px rgba(79, 70, 229, 0.24);
 }
 
 .service-card:hover .service-icon-box {
-  background: linear-gradient(135deg, var(--blue-500), var(--navy-800));
-  color: var(--surface-white);
-  transform: rotate(-4deg) scale(1.06);
+  transform: rotate(-5deg) scale(1.08);
 }
 
 .service-icon-box svg {
@@ -1015,16 +1079,46 @@ h1, h2, h3, .font-display {
 }
 
 .condition-card {
-  background: var(--blue-100);
-  border: 1px solid var(--border-ice);
+  background: linear-gradient(180deg, #eff7ff 0%, #ffffff 72%);
+  border: 1px solid #bfe0ff;
+  border-top: 4px solid #0879c5;
   border-radius: var(--radius-md);
   padding: 28px 24px;
+  box-shadow: var(--shadow-sm);
   transition: transform var(--transition), background-color var(--transition), box-shadow var(--transition), border-color var(--transition);
 }
 
+.condition-card:nth-child(2) {
+  background: linear-gradient(180deg, #eef2ff 0%, #ffffff 72%);
+  border-color: #c7d2fe;
+  border-top-color: #4f46e5;
+}
+
+.condition-card:nth-child(3) {
+  background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 72%);
+  border-color: #a7f3d0;
+  border-top-color: #0d9488;
+}
+
+.condition-card:nth-child(4) {
+  background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 72%);
+  border-color: #fbcfe8;
+  border-top-color: #db2777;
+}
+
+.condition-card:nth-child(5) {
+  background: linear-gradient(180deg, #fffbeb 0%, #ffffff 72%);
+  border-color: #fde68a;
+  border-top-color: #d97706;
+}
+
+.condition-card:nth-child(6) {
+  background: linear-gradient(180deg, #ecfeff 0%, #ffffff 72%);
+  border-color: #a5f3fc;
+  border-top-color: #0891b2;
+}
+
 .condition-card:hover {
-  background: var(--surface-white);
-  border-color: var(--blue-400);
   transform: translateY(-6px);
   box-shadow: var(--shadow-md);
 }
@@ -1035,13 +1129,18 @@ h1, h2, h3, .font-display {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--navy-800);
-  background: var(--surface-white);
-  border: 1px solid var(--border-ice);
-  padding: 4px 11px;
+  color: var(--surface-white);
+  background: #0879c5;
+  padding: 5px 12px;
   border-radius: var(--radius-pill);
   margin-bottom: 14px;
 }
+
+.condition-card:nth-child(2) .condition-badge { background: #4f46e5; }
+.condition-card:nth-child(3) .condition-badge { background: #0d9488; }
+.condition-card:nth-child(4) .condition-badge { background: #db2777; }
+.condition-card:nth-child(5) .condition-badge { background: #d97706; }
+.condition-card:nth-child(6) .condition-badge { background: #0891b2; }
 
 .condition-card h3 {
   font-size: 1.38rem;
@@ -1225,17 +1324,35 @@ h1, h2, h3, .font-display {
 }
 
 .pillar-card {
-  background: var(--blue-100);
-  border: 1px solid var(--border-ice);
+  background: linear-gradient(180deg, #eff7ff 0%, #ffffff 70%);
+  border: 1px solid #bfe0ff;
+  border-top: 4px solid #0879c5;
   border-radius: var(--radius-md);
   padding: 28px 22px;
+  box-shadow: var(--shadow-sm);
   transition: transform var(--transition), border-color var(--transition), background-color var(--transition), box-shadow var(--transition);
+}
+
+.pillar-card:nth-child(2) {
+  background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 70%);
+  border-color: #a7f3d0;
+  border-top-color: #0d9488;
+}
+
+.pillar-card:nth-child(3) {
+  background: linear-gradient(180deg, #fffbeb 0%, #ffffff 70%);
+  border-color: #fde68a;
+  border-top-color: #d97706;
+}
+
+.pillar-card:nth-child(4) {
+  background: linear-gradient(180deg, #eef2ff 0%, #ffffff 70%);
+  border-color: #c7d2fe;
+  border-top-color: #4f46e5;
 }
 
 .pillar-card:hover {
   transform: translateY(-6px);
-  background: var(--surface-white);
-  border-color: var(--blue-400);
   box-shadow: var(--shadow-md);
 }
 
